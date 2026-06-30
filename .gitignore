@@ -1,0 +1,11 @@
+# Virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Environment variables (secret API keys)
+.env
+
+# Logs and system generated files
+*.log
+.system_generated/
